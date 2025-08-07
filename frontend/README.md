@@ -68,3 +68,20 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+Ajouter un compte en admin et user voila les deux curls possible : 
+
+admin : 
+
+curl -X PATCH http://localhost:4555/usertype \
+-H "Content-Type: application/json" \
+-d '{"id": "user2", "newType": "admin"}'
+
+
+et user :
+
+curl -X POST http://localhost:4555/signup -H "Content-Type: application/json" -d '{"id": "user3 », "password": "user123"}'
+
+
+demandez a chatGpt de l'écrire en 1 ligne simple.
